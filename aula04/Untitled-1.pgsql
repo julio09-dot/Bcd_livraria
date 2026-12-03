@@ -1,0 +1,2 @@
+-- SELECT * FROM produtos 
+-- ORDER BY valor DESC;

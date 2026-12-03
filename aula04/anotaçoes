@@ -1,0 +1,9 @@
+-- SELECT * FROM produtos
+
+-- SELECT  * FROM  produtos WHERE id=1
+
+-- UPDATE produtos 
+-- SET valor = 6
+-- WHERE id = 1;
+-- SELECT * FROM produtos WHERE id = 4;
+-- DELETE FROM produtos WHERE id = 4;
